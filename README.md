@@ -38,7 +38,9 @@ The project uses a star schema consisting of one fact table and five dimension t
 - dim_store
 - dim_channel
 
-![Data Model](Screenshots/07_Data_Model.png)
+![Data Model] (<img width="1393" height="726" alt="_Data_Model" src="https://github.com/user-attachments/assets/44874980-5eb6-4724-ba7f-43499a133917" />
+)
+)
 
 ## Key Performance Indicators
 
@@ -59,37 +61,43 @@ The project uses a star schema consisting of one fact table and five dimension t
 
 Central navigation page providing access to the analytical dashboards.
 
-![Home](Screenshots/01_Home.png)
+![Home](<img width="1315" height="757" alt="_Home" src="https://github.com/user-attachments/assets/8a9da8ef-c8ef-4026-a80e-dae666655c52" />
+)
 
 ### 2. Executive Overview
 
 Provides a consolidated view of key business metrics, monthly revenue trends, regional performance, and product category contribution.
 
-![Executive Overview](Screenshots/02_Executive_Overview.png)
+![Executive Overview](<img width="1318" height="753" alt="_Executive_Overview" src="https://github.com/user-attachments/assets/08c93bd9-33aa-42ff-8397-b02a958d2def" />
+)
 
 ### 3. Product Performance
 
 Analyzes product sales, category performance, merchandise profitability, discounts, and returns.
 
-![Product Performance](Screenshots/03_Product_Performance.png)
+![Product Performance](<img width="1324" height="752" alt="_Product_Performance" src="https://github.com/user-attachments/assets/812562bf-305b-4eb2-986e-1ef9bc426696" />
+)
 
 ### 4. Customer Analytics
 
 Evaluates customer purchasing behavior, customer segments, loyalty, and repeat customer performance.
 
-![Customer Analytics](Screenshots/04_Customer_Analytics.png)
+![Customer Analytics](<img width="1203" height="752" alt="_Customer_Analytics" src="https://github.com/user-attachments/assets/9c9d3149-fc84-4924-b756-6dcc1481a772" />
+)
 
 ### 5. Store & Channel Performance
 
 Compares store revenue, sales channel contribution, monthly channel trends, and detailed store performance.
 
-![Store and Channel Performance](Screenshots/05_Store_Channel_Performance.png)
+![Store and Channel Performance](<img width="1292" height="756" alt="_Store_Channel_Performance" src="https://github.com/user-attachments/assets/da49c774-6760-456d-b131-4258c2171453" />
+)
 
 ### 6. Business Insights & Recommendations
 
 Summarizes key analytical findings and proposed business actions.
 
-![Business Insights](Screenshots/06_Business_Insights.png)
+![Business Insights](<img width="1209" height="744" alt="_Business_Insights" src="https://github.com/user-attachments/assets/6c4cef28-46f2-4905-b07b-150caf33e31d" />
+)
 
 ## Key Business Insights
 
@@ -128,7 +136,8 @@ Summarizes key analytical findings and proposed business actions.
 
 The project includes a dedicated validation page for reviewing data quality, transaction coverage, KPI calculations, time intelligence measures, and filter interactions.
 
-![DAX Validation](Screenshots/08_DAX_Validation.png)
+![DAX Validation](<img width="1454" height="749" alt="_DAX_Validation" src="https://github.com/user-attachments/assets/04c8a1f7-86b0-4412-8f5f-a74484548aaa" />
+)
 
 ## Dataset Information
 
