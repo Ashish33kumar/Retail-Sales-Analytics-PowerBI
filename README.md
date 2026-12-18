@@ -61,7 +61,8 @@ The project uses a star schema consisting of one fact table and five dimension t
 
 Central navigation page providing access to the analytical dashboards.
 
-![Home](<img width="1315" height="757" alt="_Home" src="https://github.com/user-attachments/assets/8a9da8ef-c8ef-4026-a80e-dae666655c52" />
+![Home](<img width="1315" height="757" alt="_Home" src="https://github.com/user-attachments/assets/409be7f7-8e2a-400e-86c6-09081a03bae8" />
+
 )
 
 ### 2. Executive Overview
