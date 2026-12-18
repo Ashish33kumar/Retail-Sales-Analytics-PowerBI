@@ -69,35 +69,40 @@ Central navigation page providing access to the analytical dashboards.
 
 Provides a consolidated view of key business metrics, monthly revenue trends, regional performance, and product category contribution.
 
-![Executive Overview](<img width="1318" height="753" alt="_Executive_Overview" src="https://github.com/user-attachments/assets/08c93bd9-33aa-42ff-8397-b02a958d2def" />
+![Executive Overview](<img width="1318" height="753" alt="_Executive_Overview" src="https://github.com/user-attachments/assets/09ec9952-cc25-43bd-b44f-75023c92b26e" />
+
 )
 
 ### 3. Product Performance
 
 Analyzes product sales, category performance, merchandise profitability, discounts, and returns.
 
-![Product Performance](<img width="1324" height="752" alt="_Product_Performance" src="https://github.com/user-attachments/assets/812562bf-305b-4eb2-986e-1ef9bc426696" />
+![Product Performance](<img width="1324" height="752" alt="_Product_Performance" src="https://github.com/user-attachments/assets/e6401ccc-9cce-49a8-a9e7-33af7d4dbe8b" />
+
 )
 
 ### 4. Customer Analytics
 
 Evaluates customer purchasing behavior, customer segments, loyalty, and repeat customer performance.
 
-![Customer Analytics](<img width="1203" height="752" alt="_Customer_Analytics" src="https://github.com/user-attachments/assets/9c9d3149-fc84-4924-b756-6dcc1481a772" />
+![Customer Analytics](<img width="1203" height="752" alt="_Customer_Analytics" src="https://github.com/user-attachments/assets/4462c0e7-1833-4431-b2f8-742c14271257" />
+
 )
 
 ### 5. Store & Channel Performance
 
 Compares store revenue, sales channel contribution, monthly channel trends, and detailed store performance.
 
-![Store and Channel Performance](<img width="1292" height="756" alt="_Store_Channel_Performance" src="https://github.com/user-attachments/assets/da49c774-6760-456d-b131-4258c2171453" />
+![Store and Channel Performance](<img width="1292" height="756" alt="_Store_Channel_Performance" src="https://github.com/user-attachments/assets/a1c8e5eb-c518-43d7-8392-3269fcadaa89" />
+
 )
 
 ### 6. Business Insights & Recommendations
 
 Summarizes key analytical findings and proposed business actions.
 
-![Business Insights](<img width="1209" height="744" alt="_Business_Insights" src="https://github.com/user-attachments/assets/6c4cef28-46f2-4905-b07b-150caf33e31d" />
+![Business Insights](<img width="1209" height="744" alt="_Business_Insights" src="https://github.com/user-attachments/assets/fe04f613-152a-4a8a-aec3-e3dac9a2940e" />
+
 )
 
 ## Key Business Insights
@@ -137,7 +142,8 @@ Summarizes key analytical findings and proposed business actions.
 
 The project includes a dedicated validation page for reviewing data quality, transaction coverage, KPI calculations, time intelligence measures, and filter interactions.
 
-![DAX Validation](<img width="1454" height="749" alt="_DAX_Validation" src="https://github.com/user-attachments/assets/04c8a1f7-86b0-4412-8f5f-a74484548aaa" />
+![DAX Validation](<img width="1454" height="749" alt="_DAX_Validation" src="https://github.com/user-attachments/assets/871642ff-2f43-4671-bf12-c92fac282b7f" />
+
 )
 
 ## Dataset Information
